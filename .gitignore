@@ -1,0 +1,20 @@
+# Dependencias y compilados
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+target/
+
+# Variables de entorno locales (credenciales reales)
+.env
+backend/.env
+frontend/.env
+
+# IDE y archivos temporales
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+nbproject/
+.github/
